@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="./assets/ascii.svg" width="100%" alt="Moydul Islam, Product Designer: ASCII art of the Figma logo spinning in 3D, breaking apart and becoming the Claude logo">
+  <img src="./assets/banner.svg" width="100%" alt="Moydul Islam: product designer who loves designing and shipping. Tools shown: Figma, ChatGPT, Claude, Illustrator and Photoshop.">
 </p>
